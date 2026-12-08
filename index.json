@@ -16,11 +16,11 @@
     "preview": null
   },
   "datasette": {
-    "stable": "0.65.6",
+    "stable": "0.65.7",
     "preview": "1.0a47"
   },
   "datasette-plugins": {
-    "stable": "0.65.6",
+    "stable": "0.65.7",
     "preview": "1.0a47"
   }
 }
