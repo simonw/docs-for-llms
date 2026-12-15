@@ -4,7 +4,7 @@
     "preview": null
   },
   "sqlite-utils": {
-    "stable": "4.3",
+    "stable": "4.4",
     "preview": "4.0rc4"
   },
   "llm": {
