@@ -1,8 +1,4 @@
 {
-  "shot-scraper": {
-    "stable": "1.12",
-    "preview": null
-  },
   "llm": {
     "stable": "0.38",
     "preview": "0.32rc2"
@@ -11,6 +7,14 @@
     "stable": "0.17",
     "preview": null
   },
+  "shot-scraper": {
+    "stable": "1.12",
+    "preview": null
+  },
+  "sqlite-utils": {
+    "stable": "4.4",
+    "preview": "4.0rc4"
+  },
   "datasette": {
     "stable": "0.65.7",
     "preview": "1.0a49"
@@ -18,9 +22,5 @@
   "datasette-plugins": {
     "stable": "0.65.7",
     "preview": "1.0a49"
-  },
-  "sqlite-utils": {
-    "stable": "4.4",
-    "preview": "4.0rc4"
   }
 }
